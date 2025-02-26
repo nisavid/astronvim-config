@@ -78,6 +78,19 @@ return {
   { import = "astrocommunity.editing-support.copilotchat-nvim" },
   {
     "CopilotC-Nvim/CopilotChat.nvim",
+    dependencies = {
+      {
+        "AstroNvim/astrocore",
+        opts = {
+          options = {
+            g = {
+              -- FIXME: This doesn't actually work
+              copilot_chat_prefix = "<Leader>C",
+            },
+          },
+        },
+      },
+    },
     opts = {
       model = "claude-3.7-sonnet-thought",
     },
